@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="servlet-006-redirection">
+    <output-path>$PROJECT_DIR$/out/artifacts/servlet_006_redirection</output-path>
+    <root id="root" />
+  </artifact>
+</component>

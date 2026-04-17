@@ -1,0 +1,8 @@
+com\itshaala\service\ProductService.class
+com\itshaala\dao\ProductDao.class
+com\itshaala\model\Product.class
+com\itshaala\DBUtil\ConnectionUtil.class
+com\itshaala\controller\ProductController.class
+App.class
+com\itshaala\constants\MySQLConstants.class
+com\itshaala\servlet\ProductServlet.class

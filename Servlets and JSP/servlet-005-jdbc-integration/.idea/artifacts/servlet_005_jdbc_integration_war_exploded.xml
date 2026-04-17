@@ -1,0 +1,18 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="servlet-005-jdbc-integration:war exploded">
+    <output-path>$PROJECT_DIR$/out/artifacts/servlet_005_jdbc_integration_war_exploded</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="servlet-005-jdbc-integration" />
+        </element>
+        <element id="directory" name="lib">
+          <element id="library" level="project" name="Maven: com.mysql:mysql-connector-j:9.6.0" />
+          <element id="library" level="project" name="Maven: com.google.protobuf:protobuf-java:4.31.1" />
+          <element id="library" level="project" name="Maven: org.projectlombok:lombok:1.18.42" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="servlet-005-jdbc-integration/web/Web" />
+    </root>
+  </artifact>
+</component>

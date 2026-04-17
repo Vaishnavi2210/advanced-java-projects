@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Student_ServletCRUD" />
+        <module name="_004_Servlet_JSP" />
+        <module name="servlet-hello-001" />
+        <module name="servlet-002" />
+        <module name="_005_Servlet-JDBC-integration" />
+        <module name="servlet-003" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
